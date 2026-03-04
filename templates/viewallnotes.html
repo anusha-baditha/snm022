@@ -1,0 +1,28 @@
+{% extends 'dashboard.html' %}
+{% block title %}ViewAllNotes-NotesNest {% endblock %}
+{% block addcss %}<link rel="stylesheet" href="/static/viewallnotes.css"> {% endblock %}
+
+{% block content %}
+<body>
+<h2>All Notes</h2>
+<table>
+    <tr>
+        <th>NID</th>
+        <th>Title</th>
+        <th>Created At</th>
+    </tr>
+    {% for i in notesdata %}
+    <tr>
+        <td>{{i[0]}}</td>
+        <td>{{i[1]}}</td>
+        <td>{{i[2]}}</td>
+        <td><a href="{{url_for('viewnotes',nid=i[0])}}" style="color: azure;">view</a></td>
+        <td><a href="{{url_for('updatenotes',nid=i[0])}}" style="color: azure;">update</a></td>
+        <td><a href="{{url_for('deletenotes',nid=i[0])}}" style="color: azure;">delete</a></td>
+
+    </tr>
+    {% endfor %}
+</table>
+</body>
+
+{% endblock %}

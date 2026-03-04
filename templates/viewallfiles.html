@@ -1,0 +1,28 @@
+{% extends 'dashboard.html' %}
+{% block title %}ViewAllNotes-NotesNest {% endblock %}
+{% block addcss %}<link rel="stylesheet" href="/static/viewallnotes.css"> {% endblock %}
+
+{% block content %}
+<body>
+<h2>All Files</h2>
+<table>
+    <tr>
+        <th>FID</th>
+        <th>Filename</th>
+        <th>Created At</th>
+    </tr>
+    {% for i in filesdata %}
+    <tr>
+        <td>{{i[0]}}</td>
+        <td>{{i[1]}}</td>
+        <td>{{i[2]}}</td>
+        <td><a href="{{url_for('viewfile',fid=i[0])}}" style="color: azure;">view</a></td>
+        <td><a href="{{url_for('downloadfile',fid=i[0])}}" style="color: azure;">Download</a></td>
+        <td><a href="{{url_for('deletefile',fid=i[0])}}" style="color: azure;">delete</a></td>
+
+    </tr>
+    {% endfor %}
+</table>
+</body>
+
+{% endblock %}

@@ -1,0 +1,69 @@
+/* Add Note Page Styling */
+
+.add-note-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+.form-card {
+    background: black;
+    padding: 40px;
+    width: 450px;
+    border-radius: 12px;
+    border: 2px solid red;
+    box-shadow: 0 0 25px red;
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: red;
+    text-shadow: 0 0 10px red;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid red;
+    background: #1a0000;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    box-shadow: 0 0 12px red;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: red;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    box-shadow: 0 0 20px red;
+    transform: scale(1.03);
+}

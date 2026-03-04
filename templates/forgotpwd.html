@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forgot - NotesNest</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/register.css">
+</head>
+ {% with messages = get_flashed_messages() %}
+  {% if messages %}
+    
+    {% for message in messages %}
+      <p style="color:beige">{{message}}</p> 
+    {% endfor %}
+   
+  {% endif %}
+{% endwith %}
+<body>
+
+<a href="{{url_for('home')}}" class="register-back-btn">Back</a>
+
+<div class="register-container">
+    
+    <form method="post">
+    <input type="email" name='email' placeholder="Email" class="register-input">
+    <button class="register-button">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
