@@ -7,7 +7,7 @@ from mysql.connector import (connection)
 from io import BytesIO
 import  re
 import flask_excel as excel
-mydb=connection.MySQLConnection(user='root',host='localhost',password='admin',db='project2')
+mydb=connection.MySQLConnection(user='flaskuser',host='localhost',password='password',db='flaskdb')
 app=Flask(__name__)
 excel.init_excel(app)
 app.secret_key='code123'
